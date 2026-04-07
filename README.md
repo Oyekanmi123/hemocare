@@ -4,7 +4,7 @@
 
 ### _Your Daily Hemorrhoid Care Companion_
 
-**Evidence-based · Stage-adaptive · AI-powered · Built from lived experience**
+**Evidence-based · Stage-adaptive · Built from lived experience**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-3D6B52?style=for-the-badge&logo=vercel)](https://hemocare-six.vercel.app)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org)
@@ -24,8 +24,8 @@
   <p><strong>Dashboard</strong></p>
   <img src="./screenshots/HomePage.PNG" width="250"/>
 
-  <p><strong>Meal Plan</strong></p><
-  img src="./screenshots/Meals.PNG" width="250"/>
+  <p><strong>Meal Plan</strong></p>
+  <img src="./screenshots/Meals.PNG" width="250"/>
 
   <p><strong>Hydration Tracker</strong></p>
   <img src="./screenshots/HydrationTracker.PNG" width="250"/>
@@ -33,6 +33,16 @@
   <p><strong>Symptom Log</strong></p>
   <img src="./screenshots/SymptomLog.PNG" width="250"/>
 </div>
+
+---
+
+## 🚀 Quick Overview
+
+HemoCare is a stage-adaptive digital health companion designed to help individuals manage hemorrhoids daily through personalized nutrition, hydration tracking, symptom logging, and safe movement routines.
+
+Built with React and focused on real-life usability, it supports prevention, consistency, and long-term habit formation-not just symptom treatment.
+
+👉 Live App: https://hemocare-six.vercel.app
 
 ---
 
@@ -89,11 +99,11 @@ HemoCare is the first mobile digital companion built **specifically for hemorrho
 ### What makes it different
 
 - 🎯 **Stage-adaptive** — change your stage and your entire plan (meals, exercises, tips) updates instantly
-- 🤖 **AI-powered** — recommendations adapt based on your symptom patterns, diet, and activity
 - 📅 **Daily companion model** — present throughout your day, not just during flare-ups
 - 💚 **Evidence-based** — all guidance grounded in published colorectal health research
 - 🔔 **Proactive alerting** — nudges you _before_ triggers occur, not after
 - 🌍 **Fully inclusive** — gender-neutral, age-inclusive, all stages supported
+- 🤖 **Smart recommendations (planned)** — will adapt based on symptom patterns and activity
 
 ---
 
@@ -134,7 +144,7 @@ HemoCare is the first mobile digital companion built **specifically for hemorrho
 - 6-symptom tracker: Pain, Bleeding, Itching, Swelling, Prolapse, Bowel Movement
 - Per-symptom severity slider (1–5 scale)
 - Rolling history log for pattern detection
-- Foundation for AI-powered trigger analysis
+- Foundation for future AI-powered trigger analysis
 
 ### ⚙️ My Stage
 
@@ -159,25 +169,15 @@ HemoCare is designed for **every stage** of hemorrhoid progression:
 
 ---
 
-## 📱 Screenshots
-
-> _Add real screenshots here before publishing. Suggested tool: take screenshots on Chrome DevTools at 390px (iPhone), 768px (iPad), and 1280px (Desktop)._
-
-| Mobile           | Tablet           | Desktop          |
-| ---------------- | ---------------- | ---------------- |
-| _Add screenshot_ | _Add screenshot_ | _Add screenshot_ |
-
----
-
 ## 🛠 Tech Stack
 
-| Technology               | Purpose                                    |
-| ------------------------ | ------------------------------------------ |
-| **React 18**             | UI framework                               |
-| **Vite 5**               | Build tool & dev server                    |
-| **CSS-in-JS**            | Styling (inline styles with design tokens) |
-| **Anthropic Claude API** | AI-powered recommendations _(roadmap)_     |
-| **Vercel**               | Hosting & deployment                       |
+| Technology               | Purpose                                                     |
+| ------------------------ | ----------------------------------------------------------- |
+| **React 18**             | UI framework                                                |
+| **Vite 5**               | Build tool & dev server                                     |
+| **CSS-in-JS**            | Styling (inline styles with design tokens)                  |
+| **Anthropic Claude API** | AI-powered recommendations _(planned, not yet implemented)_ |
+| **Vercel**               | Hosting & deployment                                        |
 
 ### Responsive Design
 
@@ -202,7 +202,7 @@ Desktop (>1024px) → Fixed sidebar, 3-column stats, multi-column content
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/hemocare.git
+git clone https://github.com/Oyekanmi123/hemocare.git
 cd hemocare
 
 # 2. Install dependencies
@@ -240,6 +240,12 @@ hemocare/
 │   ├── App.jsx               # Main application (all components)
 │   ├── main.jsx              # React entry point
 │   └── index.css             # Global reset styles
+├── screenshots/
+│   ├── HomePage.PNG          # Screenshot of dashboard
+│   ├── HydrationTracker.PNG  # Screenshot of water page
+│   ├── Meals.PNG             # Screenshot of meal plans
+│   ├── Movement.PNG          # Screenshot of movement page
+│   ├── SymptomLog.PNG        # Screenshot of symptom log page
 ├── index.html                # HTML shell
 ├── vite.config.js            # Vite configuration
 ├── package.json
